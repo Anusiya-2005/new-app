@@ -1,0 +1,47 @@
+body {
+    background-color: #f9f9fb;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 900px;
+    margin: 50px auto;
+    background: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+}
+
+#blog-container h1 {
+    font-size: 38px;
+    color: #02030B;
+    text-align: center;
+    line-height: 1.2;
+}
+
+/* அந்த ஸ்பெஷல் பச்சை நிறம் (Preview Green) */
+#blog-container h1 span {
+    color: #2DB787;
+}
+
+#blog-container p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #6F6C90;
+    margin-bottom: 25px;
+}
+
+#blog-container img {
+    width: 100%;
+    border-radius: 12px;
+    margin: 20px 0;
+    display: block;
+}
+
+#loading {
+    text-align: center;
+    font-size: 20px;
+    color: #2DB787;
+    font-weight: bold;
+}
