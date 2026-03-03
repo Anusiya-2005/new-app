@@ -30,7 +30,7 @@ async function fetchBlog() {
 
     } catch (error) {
         console.error("Error fetching blog:", error);
-        container.innerHTML = "டேட்டா கொண்டு வருவதில் சிக்கல் ஏற்பட்டுள்ளது.";
+        container.innerHTML = "There was a problem when fetching the data";
     }
 }
 
